@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Fillharmonie Beauty Clinic Karlsruhe – persönliche Beratung zu ästhetischer Medizin, Hyaluron und Gesichtsbehandlungen bei Dr. Rebwar Rasaei.">
+  <meta name="theme-color" content="#18151a">
+  <title>Fillharmonie Beauty Clinic | Ästhetische Medizin Karlsruhe</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="praxis.js" defer></script>
+  <script src="galerie.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="header">
+  <div class="shell nav-inner">
+    <a class="brand" href="#start" aria-label="Fillharmonie Beauty Clinic – Startseite">
+      <span class="lotus" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+      <span class="brand-type"><strong>Fillharmonie<span class="brand-dot">.</span></strong><small>BEAUTY CLINIC · KARLSRUHE</small></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Menü öffnen"><span></span><span></span><span></span></button>
+    <nav id="nav-links" aria-label="Hauptnavigation">
+      <a href="#leistungen">Behandlungen</a><a href="#galerie">Galerie</a><a href="#preise">Preise</a><a href="#arzt">Über uns</a>
+      <a class="btn btn-small" href="#kontakt">Termin anfragen <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" id="start">
+    <div class="shell hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> Ästhetische Medizin in Karlsruhe</p>
+        <h1>Ästhetik in<br><em>Harmonie.</em></h1>
+        <p class="lead">Individuelle Behandlungskonzepte für Gesicht und Haut. Persönliche Beratung bei Dr. med. ir Rebwar Rasaei in der Fillharmonie Beauty Clinic.</p>
+        <div class="actions"><a class="btn" href="#kontakt">Beratung vereinbaren <span aria-hidden="true">↗</span></a><a class="text-link" href="#leistungen">Behandlungen entdecken <span aria-hidden="true">↓</span></a></div>
+        <div class="hero-foot"><span>Ärztliche Beratung</span><span>Individuelle Planung</span><span>Karlsruhe</span></div>
+      </div>
+      <figure class="hero-photo">
+        <img src="bilder/titelbild.webp" alt="Editorialporträt eines Models in warmem Tageslicht" width="1448" height="1086" fetchpriority="high">
+        <figcaption>Symbolbild · kein Behandlungsergebnis</figcaption>
+        <span class="accent-square" aria-hidden="true"></span>
+      </figure>
+    </div>
+  </section>
+  <div class="intro-strip"><div class="shell intro-inner"><span>GESICHT &amp; KONTUR</span><span>FALTENBEHANDLUNG</span><span>HAUT &amp; KÖRPER</span><a href="#arzt">DR. REBWAR RASAEI <span aria-hidden="true">↗</span></a></div></div>
+
+  <section class="section shell" id="leistungen">
+    <div class="section-head"><div><p class="eyebrow">Unsere Leistungen</p><h2>Behandlungen für<br><em>Ihre Bedürfnisse.</em></h2></div><p>Wählen Sie Ihren Behandlungswunsch. Gemeinsam besprechen wir Möglichkeiten, Risiken und die individuell geeignete Vorgehensweise.</p></div>
+    <div class="treatment-filters" id="treatment-filters" aria-label="Behandlungsbereiche">
+      <button class="chip active" data-treatment-filter="Alle" aria-pressed="true">Alle</button>
+      <button class="chip" data-treatment-filter="Gesicht" aria-pressed="false">Gesicht &amp; Kontur</button>
+      <button class="chip" data-treatment-filter="Falten" aria-pressed="false">Falten</button>
+      <button class="chip" data-treatment-filter="Haut und Körper" aria-pressed="false">Haut &amp; Körper</button>
+      <button class="chip" data-treatment-filter="Medizin" aria-pressed="false">Medizinische Beratung</button>
+    </div>
+    <div class="service-grid" id="service-grid">
+      <article class="service" data-category="Gesicht"><img class="service-image" src="bilder/Rosige Lippen im eleganten Beauty-Porträt.png" alt="" aria-hidden="true"><div class="service-content"><p class="service-type">HYALURON</p><h3>Lippenaufbau</h3><p>Beratung zu Lippenkontur, Proportion und Volumen.</p><button class="service-link" data-treatment="Lippenaufbau">Termin anfragen <span>↗</span></button></div></article>
+      <article class="service" data-category="Gesicht"><img class="service-image" src="bilder/BotoxMan.jpg" alt="" aria-hidden="true"><div class="service-content"><p class="service-type">HYALURON</p><h3>Jawline &amp; Kinn</h3><p>Individuelle Planung der Kieferlinie und Kinnkontur.</p><button class="service-link" data-treatment="Jawline &amp; Kinnaufbau">Termin anfragen <span>↗</span></button></div></article>
+      <article class="service" data-category="Gesicht"><img class="service-image" src="bilder/BotoxFrau.jpg" alt="" aria-hidden="true"><div class="service-content"><p class="service-type">HYALURON</p><h3>Wangenaufbau</h3><p>Beratung zur Form und zum Volumen der Wangen.</p><button class="service-link" data-treatment="Wangenaufbau">Termin anfragen <span>↗</span></button></div></article>
+      <article class="service" data-category="Gesicht"><img class="service-image" src="bilder/titelbild.webp" alt="" aria-hidden="true"><div class="service-content"><p class="service-type">HYALURON</p><h3>Nasenkorrektur</h3><p>Ärztliche Abklärung einer möglichen Korrektur ohne Operation.</p><button class="service-link" data-treatment="Nasenkorrektur">Termin anfragen <span>↗</span></button></div></article>
+      <article class="service" data-category="Gesicht"><img class="service-image" src="bilder/BotoxFrau.jpg" alt="" aria-hidden="true"><div class="service-content"><p class="service-type">HYALURON</p><h3>Augenrinnen</h3><p>Beratung zur Region unter den Augen.</p><button class="service-link" data-treatment="Augenrinnen">Termin anfragen <span>↗</span></button></div></article>
+      <article class="service" data-category="Falten"><img class="service-image" src="bilder/BotoxFrau.jpg" alt="" aria-hidden="true"><div class="service-content"><p class="service-type">FALTENBEHANDLUNG</p><h3>Nasolabial &amp; Marionette</h3><p>Behandlungsmöglichkeiten für die Falten im Mund- und Wangenbereich.</p><button class="service-link" data-treatment="Nasolabial- &amp; Marionettenfalten">Termin anfragen <span>↗</span></button></div></article>
+      <article class="service" data-category="Falten"><img class="service-image" src="bilder/BotoxMan.jpg" alt="" aria-hidden="true"><div class="service-content"><p class="service-type">FALTENBEHANDLUNG</p><h3>Mimikfalten</h3><p>Beratung zu Stirnfalten, Zornesfalten und Krähenfüßen – für Frauen und Männer.</p><button class="service-link" data-treatment="Mimikfalten">Termin anfragen <span>↗</span></button></div></article>
+      <article class="service" data-category="Haut und Körper"><img class="service-image" src="bilder/Elegante roséfarbene Gartenrose im Studio.png" alt="" aria-hidden="true"><div class="service-content"><p class="service-type">HAUT &amp; KÖRPER</p><h3>Dauerhafte Haarentfernung</h3><p>Individuelle Beratung zu geeigneten Behandlungszonen.</p><button class="service-link" data-treatment="Haarentfernung">Termin anfragen <span>↗</span></button></div></article>
+      <article class="service" data-category="Haut und Körper"><img class="service-image" src="bilder/titelbild.webp" alt="" aria-hidden="true"><div class="service-content"><p class="service-type">KÖRPER</p><h3>Injektionslipolyse</h3><p>Ärztliche Abklärung von Eignung, Grenzen und Risiken.</p><button class="service-link" data-treatment="Injektionslipolyse">Termin anfragen <span>↗</span></button></div></article>
+      <article class="service" data-category="Medizin"><img class="service-image" src="bilder/BotoxMan.jpg" alt="" aria-hidden="true"><div class="service-content"><p class="service-type">MEDIZINISCHE BERATUNG</p><h3>Migräne-Sprechstunde</h3><p>Persönliche ärztliche Beratung zu möglichen Therapieoptionen.</p><button class="service-link" data-treatment="Migräne-Beratung">Termin anfragen <span>↗</span></button></div></article>
+      <article class="service" data-category="Medizin"><img class="service-image" src="bilder/titelbild.webp" alt="" aria-hidden="true"><div class="service-content"><p class="service-type">GESICHT</p><h3>Lidkorrektur</h3><p>Beratung zu Möglichkeiten einer Lidkorrektur (Blepharoplastik).</p><button class="service-link" data-treatment="Lidkorrektur">Termin anfragen <span>↗</span></button></div></article>
+      <article class="service service-highlight" data-category="Medizin"><img class="service-image" src="bilder/Elegante roséfarbene Gartenrose im Studio.png" alt="" aria-hidden="true"><div class="service-content"><p class="service-type">PERSÖNLICHER TERMIN</p><h3>Noch unentschlossen?</h3><p>Wir nehmen uns Zeit für Ihre Fragen.</p><button class="service-link" data-treatment="Allgemeine Beratung">Beratung wählen <span>↗</span></button></div></article>
+    </div>
+  </section>
+
+  <section class="gallery-section section" id="galerie">
+    <div class="shell">
+      <div class="section-head"><div><p class="eyebrow">Patientengalerie</p><h2>Einblicke in<br><em>unsere Arbeit.</em></h2></div><p>Eine Bildergalerie für freigegebene Behandlungsaufnahmen. Individuelle Ergebnisse sind nicht übertragbar und stellen keine Garantie dar.</p></div>
+      <div id="gallery-filters" class="treatment-filters" aria-label="Bilder nach Behandlung filtern"></div>
+      <div id="gallery-grid" class="gallery-grid" aria-live="polite"></div>
+      <div class="gallery-empty" id="gallery-empty"><div class="empty-art" aria-hidden="true"><span>F.</span></div><div><h3>Die Galerie wird ergänzt.</h3><p>Freigegebene Patientenaufnahmen werden hier nach und nach veröffentlicht.</p><a class="text-link" href="#kontakt">Fragen zu einer Behandlung? <span>↗</span></a></div></div>
+      <noscript><p>Aktivieren Sie JavaScript, um die Galerie zu öffnen.</p></noscript>
+    </div>
+  </section>
+
+  <section class="section shell" id="preise">
+    <div class="section-head"><div><p class="eyebrow">Preisübersicht</p><h2>Transparent<br><em>und persönlich.</em></h2></div><p>Die Kosten ergeben sich aus dem individuellen Behandlungskonzept und dem Materialbedarf. Vor einer Behandlung besprechen wir die Kosten mit Ihnen.</p></div>
+    <div class="price-grid" id="price-grid"></div>
+    <p class="price-note" id="price-note"></p>
+    <noscript><p>Für die Preisübersicht benötigen Sie JavaScript.</p></noscript>
+  </section>
+
+  <section id="arzt" class="doctor-section">
+    <div class="shell doctor-grid">
+      <div class="doctor-visual" aria-hidden="true"><div class="doctor-monogram">F<span>.</span></div><div class="doctor-caption"><span>FILLHARMONIE</span><span>BEAUTY CLINIC</span></div></div>
+      <div class="doctor-info">
+        <p class="eyebrow">Ihr behandelnder Arzt</p><h2>Dr. med. ir<br><em>Rebwar Rasaei</em></h2>
+        <p class="doctor-speciality">Facharzt für Orthopädie und Wirbelsäulenchirurgie</p>
+        <p>Im Mittelpunkt steht die persönliche Beratung. Wir besprechen Ihre Vorstellungen, Ihre anatomischen Voraussetzungen und die Chancen und Risiken der Behandlung. Daraus entwickeln wir gemeinsam ein individuelles Konzept.</p>
+        <a class="btn btn-light" href="#kontakt">Persönlich kennenlernen <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="kontakt" class="section shell contact-grid">
+    <div class="contact-copy"><p class="eyebrow">Kontakt &amp; Termine</p><h2>Beginnen wir<br><em>mit einem Gespräch.</em></h2><p>Für Ihre individuelle Beratung in Karlsruhe können Sie einen Termin anfragen. Bitte senden Sie über soziale Medien keine Gesundheitsdaten, Fotos oder Befunde.</p>
+      <div class="contact-details"><p><strong>Fillharmonie Beauty Clinic</strong><br>Karlsruhe, Deutschland<span id="address"></span></p><p id="public-contact" hidden></p><a class="text-link" id="instagram-contact" href="https://www.instagram.com/fillharmonie_karlsruhe/" target="_blank" rel="noopener noreferrer">@fillharmonie_karlsruhe <span>↗</span></a><a class="text-link" id="booking-link" hidden target="_blank" rel="noopener noreferrer">Online-Terminbuchung öffnen <span>↗</span></a></div>
+    </div>
+    <div class="form-panel">
+      <h3>Terminanfrage vorbereiten</h3><p>Wählen Sie Ihre Wunschbehandlung. Sie entscheiden selbst, ob und über welchen Kanal Sie die Anfrage senden.</p>
+      <form id="contact-form">
+        <label for="name">Name (optional)</label><input id="name" autocomplete="name" maxlength="100" placeholder="Ihr Name">
+        <label for="treatment">Wunschbehandlung</label><select required id="treatment"><option value="">Bitte auswählen</option><option>Lippenaufbau</option><option>Jawline &amp; Kinnaufbau</option><option>Wangenaufbau</option><option>Nasenkorrektur</option><option>Augenrinnen</option><option>Nasolabial- &amp; Marionettenfalten</option><option>Mimikfalten</option><option>Haarentfernung</option><option>Injektionslipolyse</option><option>Migräne-Beratung</option><option>Lidkorrektur</option><option>Allgemeine Beratung</option></select>
+        <button class="btn" type="submit" id="prepare-button">Anfrage vorbereiten <span aria-hidden="true">↗</span></button>
+      </form>
+      <div class="request-preview" id="request-preview" hidden><p id="request-treatment"></p><label for="request-text">Ihre vorbereitete Nachricht</label><textarea id="request-text" rows="4" readonly></textarea><div class="actions"><button type="button" class="btn btn-outline btn-small" id="copy-request">Text kopieren</button><a class="text-link" id="send-request" target="_blank" rel="noopener noreferrer">Kontakt öffnen ↗</a></div><p id="form-feedback" role="status"></p></div>
+      <small>Es werden keine Formulardaten automatisch übertragen oder gespeichert.</small>
+    </div>
+  </section>
+</main>
+<footer><div class="shell footer-inner"><a class="brand footer-brand" href="#start"><span class="brand-type"><strong>Fillharmonie<span class="brand-dot">.</span></strong><small>BEAUTY CLINIC · KARLSRUHE</small></span></a><div class="footer-links"><a href="https://www.instagram.com/fillharmonie_karlsruhe/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><button type="button" data-legal="impressum">Impressum</button><button type="button" data-legal="datenschutz">Datenschutz</button></div><p>© <span id="year">2026</span> Fillharmonie</p></div></footer>
+<dialog id="image-dialog" class="image-dialog" aria-labelledby="image-title"><button class="dialog-close" data-close-dialog aria-label="Bild schließen">×</button><img id="image-full" alt=""><div><h3 id="image-title"></h3><p id="image-description"></p></div><div class="image-controls"><button id="previous-image" class="chip" aria-label="Vorheriges Bild">← Zurück</button><span id="image-counter"></span><button id="next-image" class="chip" aria-label="Nächstes Bild">Weiter →</button></div></dialog>
+<dialog class="legal-dialog" id="legal-dialog" aria-labelledby="legal-title"><button data-close-dialog class="dialog-close" aria-label="Fenster schließen">×</button><h2 id="legal-title"></h2><div id="legal-body"></div></dialog>
+</body>
+</html>
