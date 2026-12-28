@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Illustration einer Lotusblüte">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f9f3f7"/>
+      <stop offset="1" stop-color="#eadce7"/>
+    </linearGradient>
+    <linearGradient id="petal" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#c54a9a"/>
+      <stop offset="0.75" stop-color="#efb0d4"/>
+      <stop offset="1" stop-color="#fff1f8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <ellipse cx="400" cy="430" rx="260" ry="28" fill="#d9c2d1" opacity=".45"/>
+  <g fill="url(#petal)" stroke="#bd3a8c" stroke-width="3">
+    <path d="M400 390 C310 330 295 220 400 82 C505 220 490 330 400 390Z"/>
+    <path d="M398 390 C285 362 195 275 205 154 C340 175 401 273 398 390Z"/>
+    <path d="M402 390 C515 362 605 275 595 154 C460 175 399 273 402 390Z"/>
+    <path d="M397 390 C270 398 150 348 118 236 C250 230 344 303 397 390Z"/>
+    <path d="M403 390 C530 398 650 348 682 236 C550 230 456 303 403 390Z"/>
+  </g>
+  <g fill="#f4c1dc" stroke="#bd3a8c" stroke-width="2">
+    <path d="M400 390 C340 344 330 260 400 170 C470 260 460 344 400 390Z"/>
+  </g>
+</svg>
